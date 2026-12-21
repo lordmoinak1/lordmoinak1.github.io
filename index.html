@@ -156,18 +156,17 @@ section.alt{background:rgba(201,226,241,0.45);}
     text-transform:uppercase;font-family:var(--sans);
 }
 
-/* Research */
-.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
-.research-card{
-    display:flex;flex-direction:column;background:var(--card);
-    border:1px solid var(--border);border-radius:12px;padding:1.7rem 1.6rem;
-    transition:border-color .25s, transform .25s, box-shadow .25s;
-}
-.research-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 14px 34px rgba(16,32,48,0.07);}
-.research-num{font-family:var(--serif);font-size:1.5rem;color:var(--accent);font-weight:500;margin-bottom:.7rem;line-height:1;}
-.research-card h3{font-size:1.24rem;font-weight:600;margin-bottom:.7rem;line-height:1.28;}
-.research-card p{color:var(--body);font-size:.98rem;margin-bottom:1.1rem;}
-.venues{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:1.1rem;border-top:1px solid var(--border);}
+/* Publications */
+.pub-group{font-size:1.35rem;font-weight:600;margin:2.4rem 0 .4rem;}
+.section-head + .pub-group{margin-top:0;}
+.pub-list{list-style:none;border-top:1px solid var(--border);}
+.pub{padding:1.15rem 0;border-bottom:1px solid var(--border);}
+.pub h4{font-size:1.12rem;font-weight:600;line-height:1.35;margin-bottom:.3rem;}
+.pub-authors{font-size:.94rem;line-height:1.5;}
+.pub-authors strong{color:var(--ink);font-weight:600;}
+.pub-venue{font-family:var(--serif);font-style:italic;color:var(--ink-soft);margin-top:.15rem;}
+.pub-note{font-family:var(--sans);font-style:normal;font-size:.8rem;font-weight:600;color:var(--warm);margin-left:.4rem;}
+.pub-links{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem;}
 .venue{padding:.22rem .6rem;border-radius:6px;background:var(--accent-tint);color:var(--accent);font-size:.75rem;font-weight:600;letter-spacing:.02em;}
 a.venue::after{content:" ↗";}
 a.venue:hover{background:var(--accent);color:#fff;}
@@ -261,7 +260,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <a class="email-link" href="#" aria-label="Email" title="Email">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5a1 1 0 0 0-1 1v.51l10 5.49 10-5.49V6a1 1 0 0 0-1-1H3zm19 3.79-9.52 5.23a1 1 0 0 1-.96 0L2 8.79V18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V8.79z"/></svg>
                     </a>
-                    <a href="https://scholar.google.com/citations?user=ejucgiUAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+                    <a href="https://scholar.google.com/citations?user=BOraU2MAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5 12 0z"/></svg>
                     </a>
                     <a href="https://github.com/lordmoinak1" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
@@ -319,28 +318,174 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
         <div class="section-head reveal">
             <h2 class="section-title">Research</h2>
         </div>
-        <div class="card-grid">
-            <div class="research-card reveal">
-                <div class="research-num">01</div>
-                <h3>NeuroFM</h3>
-                <p>A foundation model for brain MRI and PET — for tumor segmentation, molecular marker classification, and outcome prediction.</p>                <div class="venues"><a class="venue" href="https://europepmc.org/api/getPdf?pmcid=PMC13622827" target="_blank" rel="noopener">NeuroRAD-FM · RSNA 2026</a></div>
-            </div>
-            <div class="research-card reveal">
-                <div class="research-num">02</div>
-                <h3>NeuroINK <span class="badge-new">New</span></h3>
-                <p>A generative AI model for brain MRI and PET.</p>                <div class="venues"><a class="venue" href="https://arxiv.org/pdf/2504.04532" target="_blank" rel="noopener">BrainMRDiff · RSNA 2025</a><a class="venue" href="https://arxiv.org/pdf/2610.24044" target="_blank" rel="noopener">GliomaINK · RSNA 2026</a></div>
-            </div>
-            <div class="research-card reveal">
-                <div class="research-num">03</div>
-                <h3>NeuroDT</h3>
-                <p>Digital twins for neuro-oncology.</p>                <div class="venues"><a class="venue" href="https://arxiv.org/pdf/2510.03287" target="_blank" rel="noopener">SoC-DT · RSNA 2026</a><a class="venue" href="https://arxiv.org/pdf/2509.25280" target="_blank" rel="noopener">Anatomy-DT · arXiv</a></div>
-            </div>
-            <div class="research-card reveal">
-                <div class="research-num">04</div>
-                <h3>NeuroTracker</h3>
-                <p>Tracking tumor change across different timepoints.</p>                <div class="venues"><span class="venue">In progress</span></div>
-            </div>
-        </div>
+            <h3 class="pub-group">Journals</h3>
+            <ol class="pub-list">
+                <li class="pub">
+                    <h4>BrainMRDiff: A Diffusion Model for Anatomically Consistent Brain MRI Synthesis</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Saumya Gupta, Annie Singh, Chao Chen, Gagandeep Singh, Prateek Prasanna</p>
+                    <p class="pub-venue">MELBA 2026 <span class="pub-note">Accepted · also at RSNA 2025</span></p>
+                    <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2504.04532" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Digital Twins in Neuro-Oncology: A Systematic Review of Current Implementations, Technical Strategies, and Clinical Applications</h4>
+                    <p class="pub-authors">Annie Singh, Fatima Ahmad Qureshy, Angelica Kurtz, <strong>Moinak Bhattacharya</strong>, Prateek Prasanna, Gagandeep Singh</p>
+                    <p class="pub-venue">Radiology: Imaging Cancer 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1148/rycan.250567" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>RadGazeGen: Radiomics and Gaze-guided Chest X-ray Generation using Diffusion Models</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Gagandeep Singh, Shubham Jain, Prateek Prasanna</p>
+                    <p class="pub-venue">Journal of Medical Imaging 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/1.jmi.13.s1.s11205" target="_blank" rel="noopener">Paper</a><a class="venue" href="https://arxiv.org/pdf/2410.00307" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>GazeLT: Visual Attention-guided Long-tailed Disease Classification in Chest Radiographs</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Gagandeep Singh, Shubham Jain, Prateek Prasanna</p>
+                    <p class="pub-venue">MELBA 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.59275/j.melba.2026-d8c8" target="_blank" rel="noopener">Paper</a><a class="venue" href="https://arxiv.org/pdf/2508.09478" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Deep Learning and Radiomics-based Vascular Calcification Characterization in Dental Cone Beam Computed Tomography as a Predictive Tool for Cardiovascular Disease: A Proof-of-concept Study</h4>
+                    <p class="pub-authors">Mina Mahdian, Amr A. Ahmed, <strong>Moinak Bhattacharya</strong>, Prateek Prasanna</p>
+                    <p class="pub-venue">Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology 2025</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1016/j.oooo.2024.12.010" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+            </ol>
+            <h3 class="pub-group">Conferences</h3>
+            <ol class="pub-list">
+                <li class="pub">
+                    <h4>PEaRL: Pathway-Enhanced Representation Learning for Gene and Pathway Expression Prediction from Histology</h4>
+                    <p class="pub-authors">Sejuti Majumder, Saarthak Kapse, <strong>Moinak Bhattacharya</strong>, Xuan Xu, Alisa Yurovsky, Prateek Prasanna</p>
+                    <p class="pub-venue">WACV 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1109/wacv61042.2026.00777" target="_blank" rel="noopener">Paper</a><a class="venue" href="https://arxiv.org/pdf/2510.03455" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Gaze2Report: Radiology Report Generation via Visual-Gaze Prompt Tuning of LLMs</h4>
+                    <p class="pub-authors">Aishik Konwer, <strong>Moinak Bhattacharya</strong>, Prateek Prasanna</p>
+                    <p class="pub-venue">ISBI 2026 <span class="pub-note">Oral</span></p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1109/isbi61048.2026.11515599" target="_blank" rel="noopener">Paper</a><a class="venue" href="https://arxiv.org/pdf/2604.08600" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Vessel-Aware Deep Learning for OCTA-Based Detection of AMD</h4>
+                    <p class="pub-authors">Margalit G. Mitzner, <strong>Moinak Bhattacharya</strong>, Zhilin Zou, Chao Chen, Prateek Prasanna</p>
+                    <p class="pub-venue">ISBI 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1109/isbi61048.2026.11515957" target="_blank" rel="noopener">Paper</a><a class="venue" href="https://arxiv.org/pdf/2603.06735" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>BreastMR-FM v1.0: A Foundational DCE-MRI Model for Breast Tumor Characterization and Outcome Prediction</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Gagandeep Singh, Chao Chen, Prateek Prasanna</p>
+                    <p class="pub-venue">SPIE Medical Imaging 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088150" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Predicting MGMT and IDH1 Status in Gliomas using Radiomic Features</h4>
+                    <p class="pub-authors">Angelica Kurtz, <strong>Moinak Bhattacharya</strong>, Prateek Prasanna, Gagandeep Singh</p>
+                    <p class="pub-venue">SPIE Medical Imaging 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088092" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Delta Radiomics from Multiparametric MRI Predicts Survival and Treatment Response in Post-treatment Glioma Patients</h4>
+                    <p class="pub-authors">Maya Balakumaran, <strong>Moinak Bhattacharya</strong>, Angelica Kurtz, Prateek Prasanna, Gagandeep Singh</p>
+                    <p class="pub-venue">SPIE Medical Imaging 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088139" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Evaluating the Clinical Plausibility of Generative AI-synthesized Imaging: A Radiologist Reader Study</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Juan Pablo Garcia Camargo, Mohammad Chaudhry, Prateek Prasanna, Gagandeep Singh</p>
+                    <p class="pub-venue">SPIE Medical Imaging 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088157" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>TopoGaze: Topological Analysis of Radiologist Gaze Patterns for Thoracic Disease Classification</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Gagandeep Singh, Prateek Prasanna, Matthew B. Obusan</p>
+                    <p class="pub-venue">SPIE Medical Imaging 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088143" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>GazeDiff: A Radiologist Visual Attention Guided Diffusion Model for Zero-shot Disease Classification</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Prateek Prasanna</p>
+                    <p class="pub-venue">MIDL 2024</p>
+                    <div class="pub-links"><a class="venue" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=BOraU2MAAAAJ&amp;citation_for_view=BOraU2MAAAAJ:_FxGoFyzp5QC" target="_blank" rel="noopener">Scholar</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Prognostic Factors for Survival in NSCLC Treated with Immunotherapy: An Institutional Analysis</h4>
+                    <p class="pub-authors">Judy Huang, Rohit Khullar, <strong>Moinak Bhattacharya</strong>, Roger Keresztes, Prateek Prasanna, Amna Falak Sher</p>
+                    <p class="pub-venue">ASCO 2024 (Journal of Clinical Oncology) <span class="pub-note">Abstract</span></p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1200/jco.2024.42.16_suppl.e20591" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Geometric Features of Pulmonary Arteries are Associated with Early Progression and Progression-free Survival in Small-cell Lung Cancer Patients Treated with Chemotherapy and Immunotherapy</h4>
+                    <p class="pub-authors">Margalit G. Mitzner, <strong>Moinak Bhattacharya</strong>, Radhika Gutta, Chao Chen, Shirish M. Gadgeel, Prateek Prasanna</p>
+                    <p class="pub-venue">SPIE Medical Imaging 2024</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3008810" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Audio-visual Feature Fusion for Improved Thoracic Disease Classification</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Prateek Prasanna</p>
+                    <p class="pub-venue">SPIE Medical Imaging 2023</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.2654571" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>RadioTransformer: A Cascaded Global-Focal Transformer for Visual Attention-guided Disease Classification</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Shubham Jain, Prateek Prasanna</p>
+                    <p class="pub-venue">ECCV 2022</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1007/978-3-031-19803-8_40" target="_blank" rel="noopener">Paper</a><a class="venue" href="https://arxiv.org/pdf/2202.11781" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>GazeRadar: A Gaze and Radiomics-guided Disease Localization Framework</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Shubham Jain, Prateek Prasanna</p>
+                    <p class="pub-venue">MICCAI 2022</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1007/978-3-031-16437-8_66" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Comparative Analysis of Bayesian Methods for Estimation of Locally-Invariant Extremes</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Rounak Datta, R. Annie Uthra</p>
+                    <p class="pub-venue">ICECIE 2019</p>
+                    <div class="pub-links"><a class="venue" href="https://doi.org/10.1109/icecie47765.2019.8974676" target="_blank" rel="noopener">Paper</a></div>
+                </li>
+            </ol>
+            <h3 class="pub-group">Preprints</h3>
+            <ol class="pub-list">
+                <li class="pub">
+                    <h4>GliomaINK: A Tumor and Anatomy Conditioned Flow Matching Framework for 3D MRI Sequence Synthesis in Glioma Patients</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Annie Singh, Mohammad Chaudhry, Prateek Prasanna, Gagandeep Singh</p>
+                    <p class="pub-venue">arXiv 2026 <span class="pub-note">RSNA 2026</span></p>
+                    <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2610.24044" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>NeuroRAD-FM: A Distributionally Robust Foundation Model for Precision Neuro-Oncology</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Annie Singh, Angelica P. Kurtz, Fabio M. Iwamoto, Prateek Prasanna, Gagandeep Singh</p>
+                    <p class="pub-venue">Preprint 2026 <span class="pub-note">RSNA 2026</span></p>
+                    <div class="pub-links"><a class="venue" href="https://europepmc.org/api/getPdf?pmcid=PMC13622827" target="_blank" rel="noopener">Paper</a><a class="venue" href="https://arxiv.org/pdf/2509.15416" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>SoC-DT: Standard-of-Care Aligned Digital Twins for Patient-Specific Tumor Dynamics</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Gagandeep Singh, Prateek Prasanna</p>
+                    <p class="pub-venue">arXiv 2025 <span class="pub-note">RSNA 2026</span></p>
+                    <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2510.03287" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>Anatomy-DT: A Cross-Diffusion Digital Twin for Anatomical Evolution</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Gagandeep Singh, Prateek Prasanna</p>
+                    <p class="pub-venue">arXiv 2025</p>
+                    <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2509.25280" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+                <li class="pub">
+                    <h4>ImmunoDiff: A Diffusion Model for Immunotherapy Response Prediction in Lung Cancer</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Judy Huang, Amna F. Sher, Gagandeep Singh, Chao Chen, Prateek Prasanna</p>
+                    <p class="pub-venue">arXiv 2025</p>
+                    <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2505.23675" target="_blank" rel="noopener">arXiv</a></div>
+                </li>
+            </ol>
+            <h3 class="pub-group">Thesis</h3>
+            <ol class="pub-list">
+                <li class="pub">
+                    <h4>Convergent Patient-Centric Frameworks: From Perceptual Gaze Priors to Mechanistic Digital Twins in Precision Medicine</h4>
+                    <p class="pub-authors"><strong>Moinak Bhattacharya</strong></p>
+                    <p class="pub-venue">PhD Thesis, Stony Brook University 2026</p>
+                    <div class="pub-links"><a class="venue" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=BOraU2MAAAAJ&amp;citation_for_view=BOraU2MAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">Scholar</a></div>
+                </li>
+            </ol>
     </div>
 </section>
 
@@ -356,7 +501,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
             <a class="email-link" href="#" aria-label="Email" title="Email">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5a1 1 0 0 0-1 1v.51l10 5.49 10-5.49V6a1 1 0 0 0-1-1H3zm19 3.79-9.52 5.23a1 1 0 0 1-.96 0L2 8.79V18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V8.79z"/></svg>
             </a>
-            <a href="https://scholar.google.com/citations?user=ejucgiUAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+            <a href="https://scholar.google.com/citations?user=BOraU2MAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5 12 0z"/></svg>
             </a>
             <a href="https://github.com/lordmoinak1" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
