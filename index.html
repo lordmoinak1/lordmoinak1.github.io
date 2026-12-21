@@ -170,12 +170,16 @@ section.alt{background:rgba(201,226,241,0.45);}
 .venue{padding:.22rem .6rem;border-radius:6px;background:var(--accent-tint);color:var(--accent);font-size:.75rem;font-weight:600;letter-spacing:.02em;}
 a.venue::after{content:" ↗";}
 a.venue:hover{background:var(--accent);color:#fff;}
-.pub.has-fig{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:1.4rem;align-items:center;}
-.pub-fig{display:block;height:160px;padding:6px;background:#fff;border:1px solid var(--border);border-radius:10px;}
-.pub-fig img{width:100%;height:100%;object-fit:contain;display:block;}
-.pub-fig:hover{border-color:var(--border-strong);}
+.pub.has-fig{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:1.4rem;align-items:center;}
+.pub-cover{height:130px;padding:8px;background:#fff;border:1px solid var(--border);border-radius:10px;}
+.pub-cover img{width:100%;height:100%;object-fit:contain;display:block;}
+.pub-cover.dark{background:#1b1f27;border-color:#1b1f27;}
+.pub-cover.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--accent-tint);color:var(--accent);}
+.pub-cover.tile span{font-family:var(--serif);font-size:1.15rem;font-weight:600;line-height:1.25;}
+.pub-cover.tile small{font-size:.75rem;font-weight:600;letter-spacing:.08em;margin-top:.3rem;}
 @media (max-width:640px){
   .pub.has-fig{grid-template-columns:minmax(0,1fr);gap:.8rem;}
+  .pub-cover{width:190px;height:110px;}
 }
 
 /* Activities */
@@ -334,13 +338,16 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">MELBA 2026 <span class="pub-note">Accepted · also at RSNA 2025</span></p>
                     <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2504.04532" target="_blank" rel="noopener">arXiv</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/brainmrdiff.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/brainmrdiff.jpg" alt="Overview figure of BrainMRDiff" loading="lazy"></a>
+                    <div class="pub-cover tile" aria-hidden="true"><span>MELBA</span><small>2026</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Digital Twins in Neuro-Oncology: A Systematic Review of Current Implementations, Technical Strategies, and Clinical Applications</h4>
                     <p class="pub-authors">Annie Singh, Fatima Ahmad Qureshy, Angelica Kurtz, <strong>Moinak Bhattacharya</strong>, Prateek Prasanna, Gagandeep Singh</p>
                     <p class="pub-venue">Radiology: Imaging Cancer 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1148/rycan.250567" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>Radiology: Imaging Cancer</span><small>2026</small></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -349,7 +356,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">Journal of Medical Imaging 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/1.jmi.13.s1.s11205" target="_blank" rel="noopener">Paper</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/radgazegen.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/radgazegen.jpg" alt="Overview figure of RadGazeGen" loading="lazy"></a>
+                    <div class="pub-cover tile" aria-hidden="true"><span>Journal of Medical Imaging</span><small>2026</small></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -358,13 +365,16 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">MELBA 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.59275/j.melba.2026-d8c8" target="_blank" rel="noopener">Paper</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/gazelt.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/gazelt.jpg" alt="Overview figure of GazeLT" loading="lazy"></a>
+                    <div class="pub-cover tile" aria-hidden="true"><span>MELBA</span><small>2026</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Deep Learning and Radiomics-based Vascular Calcification Characterization in Dental Cone Beam Computed Tomography as a Predictive Tool for Cardiovascular Disease: A Proof-of-concept Study</h4>
                     <p class="pub-authors">Mina Mahdian, Amr A. Ahmed, <strong>Moinak Bhattacharya</strong>, Prateek Prasanna</p>
                     <p class="pub-venue">Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology 2025</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1016/j.oooo.2024.12.010" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover"><img src="assets/img/venues/oooo.jpg" alt="Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology masthead" loading="lazy"></div>
                 </li>
             </ol>
             <h3 class="pub-group">Conferences</h3>
@@ -376,7 +386,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">RSNA Annual Meeting 2026 <span class="pub-note">Oral</span></p>
                     <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2610.24044" target="_blank" rel="noopener">arXiv</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/gliomaink.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/gliomaink.jpg" alt="Overview figure of GliomaINK" loading="lazy"></a>
+                    <div class="pub-cover"><img src="assets/img/venues/rsna2026.jpg" alt="RSNA 2026 logo" loading="lazy"></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -385,7 +395,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">RSNA Annual Meeting 2026</p>
                     <div class="pub-links"><a class="venue" href="https://europepmc.org/api/getPdf?pmcid=PMC13622827" target="_blank" rel="noopener">Paper</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/neurorad-fm.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/neurorad-fm.jpg" alt="Overview figure of NeuroRAD-FM" loading="lazy"></a>
+                    <div class="pub-cover"><img src="assets/img/venues/rsna2026.jpg" alt="RSNA 2026 logo" loading="lazy"></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -394,7 +404,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">RSNA Annual Meeting 2026</p>
                     <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2510.03287" target="_blank" rel="noopener">arXiv</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/soc-dt.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/soc-dt.jpg" alt="Overview figure of SoC-DT" loading="lazy"></a>
+                    <div class="pub-cover"><img src="assets/img/venues/rsna2026.jpg" alt="RSNA 2026 logo" loading="lazy"></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -403,7 +413,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">WACV 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1109/wacv61042.2026.00777" target="_blank" rel="noopener">Paper</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/pearl.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/pearl.jpg" alt="Overview figure of PEaRL" loading="lazy"></a>
+                    <div class="pub-cover dark"><img src="assets/img/venues/wacv2026.png" alt="WACV 2026 logo" loading="lazy"></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -412,7 +422,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">ISBI 2026 <span class="pub-note">Oral</span></p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1109/isbi61048.2026.11515599" target="_blank" rel="noopener">Paper</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/gaze2report.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/gaze2report.jpg" alt="Overview figure of Gaze2Report" loading="lazy"></a>
+                    <div class="pub-cover"><img src="assets/img/venues/isbi2026.jpg" alt="ISBI 2026 logo" loading="lazy"></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -421,37 +431,52 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">ISBI 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1109/isbi61048.2026.11515957" target="_blank" rel="noopener">Paper</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/vessel-amd.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/vessel-amd.jpg" alt="Overview figure of Vessel-Aware" loading="lazy"></a>
+                    <div class="pub-cover"><img src="assets/img/venues/isbi2026.jpg" alt="ISBI 2026 logo" loading="lazy"></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>BreastMR-FM v1.0: A Foundational DCE-MRI Model for Breast Tumor Characterization and Outcome Prediction</h4>
                     <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Gagandeep Singh, Chao Chen, Prateek Prasanna</p>
                     <p class="pub-venue">SPIE Medical Imaging 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088150" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>SPIE Medical Imaging</span><small>2026</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Predicting MGMT and IDH1 Status in Gliomas using Radiomic Features</h4>
                     <p class="pub-authors">Angelica Kurtz, <strong>Moinak Bhattacharya</strong>, Prateek Prasanna, Gagandeep Singh</p>
                     <p class="pub-venue">SPIE Medical Imaging 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088092" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>SPIE Medical Imaging</span><small>2026</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Delta Radiomics from Multiparametric MRI Predicts Survival and Treatment Response in Post-treatment Glioma Patients</h4>
                     <p class="pub-authors">Maya Balakumaran, <strong>Moinak Bhattacharya</strong>, Angelica Kurtz, Prateek Prasanna, Gagandeep Singh</p>
                     <p class="pub-venue">SPIE Medical Imaging 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088139" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>SPIE Medical Imaging</span><small>2026</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Evaluating the Clinical Plausibility of Generative AI-synthesized Imaging: A Radiologist Reader Study</h4>
                     <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Juan Pablo Garcia Camargo, Mohammad Chaudhry, Prateek Prasanna, Gagandeep Singh</p>
                     <p class="pub-venue">SPIE Medical Imaging 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088157" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>SPIE Medical Imaging</span><small>2026</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>TopoGaze: Topological Analysis of Radiologist Gaze Patterns for Thoracic Disease Classification</h4>
                     <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Gagandeep Singh, Prateek Prasanna, Matthew B. Obusan</p>
                     <p class="pub-venue">SPIE Medical Imaging 2026</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3088143" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>SPIE Medical Imaging</span><small>2026</small></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -460,25 +485,34 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">MIDL 2024</p>
                     <div class="pub-links"><a class="venue" href="https://openreview.net/pdf?id=sUbcVVy8IU" target="_blank" rel="noopener">Paper</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/gazediff.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/gazediff.jpg" alt="Overview figure of GazeDiff" loading="lazy"></a>
+                    <div class="pub-cover tile" aria-hidden="true"><span>MIDL</span><small>2024</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Prognostic Factors for Survival in NSCLC Treated with Immunotherapy: An Institutional Analysis</h4>
                     <p class="pub-authors">Judy Huang, Rohit Khullar, <strong>Moinak Bhattacharya</strong>, Roger Keresztes, Prateek Prasanna, Amna Falak Sher</p>
                     <p class="pub-venue">ASCO 2024 (Journal of Clinical Oncology) <span class="pub-note">Abstract</span></p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1200/jco.2024.42.16_suppl.e20591" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>ASCO</span><small>2024</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Geometric Features of Pulmonary Arteries are Associated with Early Progression and Progression-free Survival in Small-cell Lung Cancer Patients Treated with Chemotherapy and Immunotherapy</h4>
                     <p class="pub-authors">Margalit G. Mitzner, <strong>Moinak Bhattacharya</strong>, Radhika Gutta, Chao Chen, Shirish M. Gadgeel, Prateek Prasanna</p>
                     <p class="pub-venue">SPIE Medical Imaging 2024</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.3008810" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>SPIE Medical Imaging</span><small>2024</small></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Audio-visual Feature Fusion for Improved Thoracic Disease Classification</h4>
                     <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Prateek Prasanna</p>
                     <p class="pub-venue">SPIE Medical Imaging 2023</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1117/12.2654571" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>SPIE Medical Imaging</span><small>2023</small></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -487,13 +521,16 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">ECCV 2022</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1007/978-3-031-19803-8_40" target="_blank" rel="noopener">Paper</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/radiotransformer.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/radiotransformer.jpg" alt="Overview figure of RadioTransformer" loading="lazy"></a>
+                    <div class="pub-cover"><img src="assets/img/venues/eccv2022.jpg" alt="ECCV 2022 proceedings cover" loading="lazy"></div>
                 </li>
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>GazeRadar: A Gaze and Radiomics-guided Disease Localization Framework</h4>
                     <p class="pub-authors"><strong>Moinak Bhattacharya</strong>, Shubham Jain, Prateek Prasanna</p>
                     <p class="pub-venue">MICCAI 2022</p>
                     <div class="pub-links"><a class="venue" href="https://doi.org/10.1007/978-3-031-16437-8_66" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                    <div class="pub-cover"><img src="assets/img/venues/miccai2022.jpg" alt="MICCAI 2022 proceedings cover" loading="lazy"></div>
                 </li>
             </ol>
             <h3 class="pub-group">Preprints</h3>
@@ -505,7 +542,7 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">arXiv 2025</p>
                     <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2509.25280" target="_blank" rel="noopener">arXiv</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/anatomy-dt.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/anatomy-dt.jpg" alt="Overview figure of Anatomy-DT" loading="lazy"></a>
+                    <div class="pub-cover tile" aria-hidden="true"><span>arXiv</span><small>2025</small></div>
                 </li>
                 <li class="pub has-fig">
                     <div>
@@ -514,16 +551,19 @@ footer .fine{margin-top:.4rem;font-size:.82rem;}
                     <p class="pub-venue">arXiv 2025</p>
                     <div class="pub-links"><a class="venue" href="https://arxiv.org/pdf/2505.23675" target="_blank" rel="noopener">arXiv</a></div>
                     </div>
-                    <a class="pub-fig" href="assets/img/papers/immunodiff.jpg" target="_blank" rel="noopener"><img src="assets/img/papers/immunodiff.jpg" alt="Overview figure of ImmunoDiff" loading="lazy"></a>
+                    <div class="pub-cover tile" aria-hidden="true"><span>arXiv</span><small>2025</small></div>
                 </li>
             </ol>
             <h3 class="pub-group">Thesis</h3>
             <ol class="pub-list">
-                <li class="pub">
+                <li class="pub has-fig">
+                    <div>
                     <h4>Convergent Patient-Centric Frameworks: From Perceptual Gaze Priors to Mechanistic Digital Twins in Precision Medicine</h4>
                     <p class="pub-authors"><strong>Moinak Bhattacharya</strong></p>
                     <p class="pub-venue">PhD Thesis, Stony Brook University 2026</p>
                     <div class="pub-links"><a class="venue" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=BOraU2MAAAAJ&amp;citation_for_view=BOraU2MAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">Scholar</a></div>
+                    </div>
+                    <div class="pub-cover tile" aria-hidden="true"><span>PhD Thesis</span><small>2026</small></div>
                 </li>
             </ol>
     </div>
